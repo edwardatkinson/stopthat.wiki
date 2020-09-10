@@ -11,6 +11,8 @@
 _Purpose: encourage the user to develop resilience and grit in replacing (not eliminating) the bad habit, and to get excited about a better life that will come without social media or video game addiction_
 
 * Colorful, gradient graph showing how many minutes/hours/days saved
+* Graph of how many heart beats or breaths that they have NOT spent on social media
+* Graph of how many dog years they've saved (or some other humorous metric)
 * Countdown to either their short goal (e.g. 1 week) or "the habit is broken milestone" like 3-weeks, that gives them a "reward"
 * Message related to their general goal or the habit they'll be replacing the bad one with, to always keep the "why" in front
 * Message from a database of related, inspiring quotations and is displayed somewhere on dashboard
