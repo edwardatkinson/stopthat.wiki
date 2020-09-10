@@ -1,0 +1,18 @@
+# User Input
+
+* Select either social media or video games as the habit they want to break
+* Select a habit or activity they want to replace it with (provide suggestions...other activities that provide a similar rush or benefit)
+* Select a general goal, something they want out of life that they feel they're not getting now (more focus, more energy, better sleep, more control over self and impulses)
+* Select a timeframe, that they feel happy to commit to to try out the app's notifications and restrictions (start as small as an afternoon, then one day, then a week, then in 3 week cycles)
+* Input estimated amount of time spent daily on the habit (use ScreenTime to estimate if they need help) and number of days a week they spend on it
+
+# Dashboard (After User Input)
+## Potential items for dashboard
+_Purpose: encourage the user to develop resilience and grit in replacing (not eliminating) the bad habit, and to get excited about a better life that will come without social media or video game addiction_
+
+* Countdown to "the habit is broken milestone" like the 3-week rule
+
+## Style
+_Purpose: be fun to look at, novel, hit the user with something exciting so that they can take the excitement of building a better life over the addiction rush_
+* Colorful graph visualizations of all data
+* Colors and presentation dynamically changes, so that it's novel and different with each login
