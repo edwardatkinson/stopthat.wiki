@@ -13,9 +13,9 @@ Last Edit By: Edward Atkinson
 ## Front Scope
 
 * User profile management (managing their inputs for estimated time spent and account details like email)
-
+* Dashboard display
 
 
 ## Database Scope
-
-Estimated minutes per day spent on activity
+* User inputs
+* Message database
