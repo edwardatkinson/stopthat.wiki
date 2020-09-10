@@ -1,1 +1,1 @@
-Welcome to the stopthat wiki!
+User right hand nav to select page
