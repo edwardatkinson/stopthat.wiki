@@ -7,6 +7,10 @@
 * Input estimated amount of time spent daily on the habit (use ScreenTime to estimate if they need help) and number of days a week they spend on it
 
 # Dashboard (After User Input)
+## Data To Visualize
+* Toggle: seconds, minutes, hours, weeks, months that have been saved
+* Days toward hitting your goal or milestone || OR || countdown towards hitting your goal
+
 ## Potential items for dashboard
 _Purpose: encourage the user to develop resilience and grit in replacing (not eliminating) the bad habit, and to get excited about a better life that will come without social media or video game addiction_
 
