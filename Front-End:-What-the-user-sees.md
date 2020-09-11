@@ -8,7 +8,7 @@
 
 # Dashboard (After User Input)
 ## Data To Visualize
-* Toggle: seconds, minutes, hours, weeks, months that have been saved
+* Graphs: seconds, minutes, hours, weeks, months that have been saved
 * Days toward hitting your goal or milestone || OR || countdown towards hitting your goal
 
 ## Potential items for dashboard
