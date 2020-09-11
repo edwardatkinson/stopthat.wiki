@@ -18,15 +18,16 @@ _Purpose: encourage the user to develop resilience and grit in replacing (not el
 * Graph of how many heart beats or breaths that they have NOT spent on social media
 * Graph of how many dog years they've saved (or some other humorous metric)
 * Countdown to either their short goal (e.g. 1 week) or "the habit is broken milestone" like 3-weeks, that gives them a "reward"
+
+## Style
+_Purpose: be fun to look at, novel, hit the user with something exciting so that they can take the excitement of building a better life over the addiction rush_
+* Colorful graph visualizations of all data
+* Colors and presentation dynamically changes, so that it's novel and different with each login
+
+## Version 2 ideas
 * Message related to their general goal or the habit they'll be replacing the bad one with, to always keep the "why" in front
 * Message from a database of related, inspiring quotations and is displayed somewhere on dashboard
 * Activity: visualize success (tie into the general goal)
 * Activity: talk to someone with the same goal
 * Activity: remember a time before the addiction? You're not re-inventing yourself, you're becoming a version of yourself you already know. You can do this.
 * Activity: plan to fail. And offer 3 strategies on how to bounce back.
-
-
-## Style
-_Purpose: be fun to look at, novel, hit the user with something exciting so that they can take the excitement of building a better life over the addiction rush_
-* Colorful graph visualizations of all data
-* Colors and presentation dynamically changes, so that it's novel and different with each login
