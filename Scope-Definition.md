@@ -8,6 +8,7 @@ Last Edit By: Edward Atkinson
 * React.js
 * PostgreSQL
 * Node
+# Data visualization library that works with react.js
 
 
 ## Front Scope
